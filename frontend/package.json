@@ -34,5 +34,12 @@
     "postcss": "^8.4.39",
     "tailwindcss": "^3.4.4",
     "vite": "^5.3.3"
+  },
+  "resolutions": {
+    "**/react-router-dom/react-router": "6.30.6",
+    "**/engine.io-client/ws": "8.23.4",
+    "**/react-router-dom/@remix-run/router": "1.23.4",
+    "**/@clerk/shared/js-cookie": "3.0.8",
+    "**/refractor/prismjs": "1.30.0"
   }
 }
